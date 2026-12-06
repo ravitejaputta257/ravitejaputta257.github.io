@@ -6,6 +6,8 @@ step, no dependencies.
 
 **Live site:** `https://ravitejaputta257.github.io/`
 
+**Flagship project:** CareerOS — `https://careeros-rt.vercel.app` (source: `https://github.com/ravitejaputta257/careeros`)
+
 The username is already filled in everywhere in `index.html` — canonical URL, social
 preview tags, structured data and the GitHub contact link. Nothing left to edit there.
 
@@ -92,16 +94,18 @@ git push
 
 ## Adding project screenshots later
 
-The two project covers are CSS-generated, deliberately — they are honest placeholders,
-not fake screenshots. When you have a real screenshot of MemberHub or AgriPredict:
+All project covers are CSS-generated, deliberately — they are honest placeholders,
+not fake screenshots. The quickest upgrade is CareerOS, because the live app is public
+and you can capture a real dashboard screenshot. The same steps work for MemberHub,
+AgriPredict, Applied or Recall:
 
-1. Save it at `assets/img/memberhub.png` (roughly 1200×900, under 300 KB, compress it
+1. Save it at `assets/img/careeros.png` (roughly 1200×900, under 300 KB, compress it
    at squoosh.app or tinypng.com).
 2. In `index.html`, replace the contents of the cover `div` for that project:
 
    ```html
-   <div class="project-cover cover-memberhub">
-     <img src="assets/img/memberhub.png" alt="MemberHub member records screen" />
+   <div class="project-cover cover-careeros">
+     <img src="assets/img/careeros.png" alt="CareerOS dashboard" />
    </div>
    ```
 
@@ -111,7 +115,8 @@ not fake screenshots. When you have a real screenshot of MemberHub or AgriPredic
    .project-cover img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
    ```
 
-Do the same for `cover-agri` / `assets/img/agripredict.png`.
+Do the same for the other covers: MemberHub uses the base `.project-cover`, and the
+rest are `cover-agri`, `cover-tracker` and `cover-recall`.
 
 ## Changing a link
 
@@ -128,6 +133,9 @@ Every claim on the page matches what can be defended in an interview:
 
 - MemberHub is labelled **team project**, and the bullets say *"supported the team on"*
   where the work was shared. It does not claim you built authentication alone.
+- CareerOS is labelled the **flagship** and says plainly that AI assistance was used for
+  implementation, while the product scope, data model and QA passes are yours. It links
+  to the live app and the public source.
 - AgriPredict is described as a **frontend role**. The page says plainly that the model
   is not your work, and publishes **no accuracy number** because you did not run the
   evaluation.
